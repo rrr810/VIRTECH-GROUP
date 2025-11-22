@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtech Group</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Virtech Group</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#divisions">Divisions</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#news">Latest News</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="contact-btn" id="contact-modal-btn">Contact Us</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1><span id="typing-text"></span></h1>
+            <p>Virtech Group unites technology, education, agriculture, and humanitarian development under one ecosystem.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('divisions')">Explore Our Divisions</button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">Contact Us</button>
+            </div>
+            <div class="services">
+                <h3>Our Services</h3>
+                <div class="services-list">
+                    <div class="service">
+                        <h4>Digital Skills Training</h4>
+                        <p>Comprehensive training in ICT, coding, and digital literacy.</p>
+                    </div>
+                    <div class="service">
+                        <h4>Web Development</h4>
+                        <p>Custom web solutions and software development services.</p>
+                    </div>
+                    <div class="service">
+                        <h4>AgriTech Consulting</h4>
+                        <p>Sustainable farming practices and technology integration.</p>
+                    </div>
+                    <div class="service">
+                        <h4>Community Programs</h4>
+                        <p>Empowerment initiatives, feeding programs, and mentorship.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Virtech Group</h2>
+            <p>Virtech Group is a multi-division company delivering solutions in technology, education, agriculture, and community empowerment. Our mission is to provide sustainable, innovative, and impactful programs that uplift individuals and communities.</p>
+            <div class="mission-vision">
+                <div class="mission-box">
+                    <h3>Mission</h3>
+                    <p>Empower society through innovation & sustainable development.</p>
+                </div>
+                <div class="vision-box">
+                    <h3>Vision</h3>
+                    <p>Build an ecosystem where technology and community upliftment work together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=John+Doe" alt="John Doe">
+                    <h3>RYAN LAGAT</h3>
+                    <p class="role">CEO & Founder</p>
+                    <p>Leading innovation and strategic direction for Virtech Group.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=Jane+Smith" alt="Jane Smith">
+                    <h3>BRAM</h3>
+                    <p class="role">CTO</p>
+                    <p>Driving technological advancements and product development.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=Mike+Johnson" alt="Mike Johnson">
+                    <h3>IAN</h3>
+                    <p class="role">Head of Education</p>
+                    <p>Overseeing educational programs and community learning initiatives.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=Sara+Williams" alt="Sara Williams">
+                    <h3>COLLINS</h3>
+                    <p class="role">Community Manager</p>
+                    <p>Managing community outreach and humanitarian projects.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=Alex+Thompson" alt="Alex Thompson">
+                    <h3>RUTH</h3>
+                    <p class="role">AgriTech Specialist</p>
+                    <p>Leading innovations in agricultural technology and sustainability.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/200x200/1DB4FF/0B1E3F?text=Linda+Garcia" alt="Linda Garcia">
+                    <h3>MELINDA</h3>
+                    <p class="role">Education Coordinator</p>
+                    <p>Coordinating educational programs and student development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divisions Section -->
+    <section id="divisions" class="divisions">
+        <div class="container">
+            <h2>Our Divisions</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Virtech Academy</h3>
+                    <p>Digital skills • ICT • Coding • Career empowerment</p>
+                    <a href="https://rrr810.github.io/virtech-academy/" target="_blank" class="btn-card">Visit</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-code"></i>
+                    <h3>Virtech Solutions</h3>
+                    <p>Web development • Software • Tech services</p>
+                    <a href="https://rrr810.github.io/webs-portfolio/" target="_blank" class="btn-card">Visit</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Virtech Agriculture (Agritech)</h3>
+                    <p>AgriTech • Organic farming • Food sustainability</p>
+                    <a href="https://rrr810.github.io/virtech-agritech/" target="_blank" class="btn-card">Visit</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>Virtech Foundation</h3>
+                    <p>Community empowerment • Feeding programs • Youth mentorship</p>
+                    <a href="https://rrr810.github.io/virtech-foundation/" target="_blank" class="btn-card">Visit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact">
+        <div class="container">
+            <h2>Our Impact</h2>
+            <div class="counters">
+                <div class="counter">
+                    <i class="fas fa-users"></i>
+                    <div class="number" data-target="300">0</div>
+                    <p>learners empowered</p>
+                </div>
+                <div class="counter">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div class="number" data-target="50">0</div>
+                    <p>community activities</p>
+                </div>
+                <div class="counter">
+                    <i class="fas fa-laptop-code"></i>
+                    <div class="number" data-target="10">0</div>
+                    <p>digital solutions created</p>
+                </div>
+                <div class="counter">
+                    <i class="fas fa-tractor"></i>
+                    <div class="number" data-target="3">0</div>
+                    <p>agricultural pilot projects</p>
+                </div>
+                <div class="counter">
+                    <i class="fas fa-handshake"></i>
+                    <div class="number" data-target="25">0</div>
+                    <p>partnerships formed</p>
+                </div>
+                <div class="counter">
+                    <i class="fas fa-award"></i>
+                    <div class="number" data-target="15">0</div>
+                    <p>awards received</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Our Partners Say</h2>
+            <div class="testimonials-carousel">
+                <div class="testimonial active">
+                    <p class="quote">"Virtech Group has transformed our community through innovative digital solutions. Their commitment to empowerment is unmatched."</p>
+                    <p class="author">Sarah Johnson</p>
+                    <p class="role">Community Leader</p>
+                </div>
+                <div class="testimonial">
+                    <p class="quote">"The agricultural initiatives have brought sustainable change to our farming practices. Truly impactful work."</p>
+                    <p class="author">Michael Chen</p>
+                    <p class="role">Farmer & Entrepreneur</p>
+                </div>
+                <div class="testimonial">
+                    <p class="quote">"Virtech Academy's programs have equipped our youth with essential digital skills for the future."</p>
+                    <p class="author">Dr. Emily Rodriguez</p>
+                    <p class="role">Education Director</p>
+                </div>
+                <button class="prev-btn"></button>
+                <button class="next-btn">></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section id="news" class="news">
+        <div class="container">
+            <h2>Latest News</h2>
+            <div class="news-grid">
+                <div class="news-item">
+                    <h3>Virtech Academy Launches New Coding Bootcamp</h3>
+                    <p>We're excited to announce our latest initiative to empower youth with digital skills through our intensive coding bootcamp program.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+                <div class="news-item">
+                    <h3>Virtech Agriculture Partners with Local Farmers</h3>
+                    <p>Our AgriTech division has partnered with local farmers to implement sustainable farming practices and improve food security.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+                <div class="news-item">
+                    <h3>Virtech Foundation Donates to Community Schools</h3>
+                    <p>Through our foundation, we've donated educational materials and resources to underprivileged schools in the region.</p>
+                    <a href="#" class="btn-read-more">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose Virtech?</h2>
+            <div class="columns">
+                <div class="column">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Innovation First</h3>
+                    <p>We use modern tech to solve real problems.</p>
+                </div>
+                <div class="column">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Driven</h3>
+                    <p>Every division uplifts society.</p>
+                </div>
+                <div class="column">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Sustainable Solutions</h3>
+                    <p>Long-term empowerment & development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="gallery-grid">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Project+1" alt="Project 1">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Event+2" alt="Event 2">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Team+3" alt="Team 3">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Agriculture+4" alt="Agriculture 4">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Foundation+5" alt="Foundation 5">
+                <img src="https://via.placeholder.com/300x200/1DB4FF/0B1E3F?text=Academy+6" alt="Academy 6">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <h3>What is Virtech Group?</h3>
+                <p>Virtech Group is a multi-division company delivering solutions in technology, education, agriculture, and community empowerment. Our mission is to provide sustainable, innovative, and impactful programs that uplift individuals and communities.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How can I join Virtech Academy?</h3>
+                <p>You can join our programs by visiting our Academy website or contacting us directly. We offer various courses in digital skills, ICT, and coding.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What services does Virtech Solutions provide?</h3>
+                <p>Virtech Solutions offers web development, software solutions, and tech services to help businesses and communities leverage technology.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How does Virtech Agriculture support farmers?</h3>
+                <p>We provide AgriTech solutions, organic farming guidance, and sustainable practices to enhance food security and agricultural productivity.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What does Virtech Foundation do?</h3>
+                <p>Our foundation focuses on community empowerment through feeding programs, youth mentorship, and humanitarian development initiatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact & Partnership</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><i class="fas fa-envelope"></i> virrtech@gmail.com</p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/254740793959" target="_blank">+254740793959</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Kenya</p>
+                    <div class="contact-buttons">
+                        <button class="btn-primary">Partner With Us</button>
+                        <button class="btn-secondary">Join Virtech</button>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="newsletter">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our newsletter for the latest updates and insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/ryanlagat9/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/ryanlagat752" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/rrr810" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#divisions">Divisions</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p>&copy; 2025 Virtech Group — All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Quick Contact</h2>
+            <form class="modal-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" required></textarea>
+                <button type="submit" class="btn-primary">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
